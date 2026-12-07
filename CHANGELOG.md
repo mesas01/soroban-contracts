@@ -13,6 +13,7 @@ All notable changes to this project are documented here. The format follows
   treasury's `fund` in one transaction, so the gateway never holds funds. Checkouts are paid once,
   can be cancelled by their merchant and expire. Events `checkout_created`, `checkout_paid` and
   `checkout_cancelled`.
+- ADR 0005: payment links fund a treasury through its own `fund`.
 - `budget-treasury` 0.4.0, reference implementation of Proof of Spend (`proof-of-spend/1`):
   budget lines per project, line and funding source with an accounting code and a currency;
   `RecordExpense` for expenses paid outside the ledger and `Pay` for payments from funds held in

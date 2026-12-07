@@ -20,6 +20,8 @@ payer ───── pay(id) ──────────► payment-gateway 
 - **All or nothing.** If the payer can't cover the amount or the treasury refuses the deposit,
   the whole transaction reverts and the checkout stays open.
 
+Design decisions: [ADR 0005](../../docs/adr/0005-payment-links-fund-treasuries.md).
+
 ## Interface
 
 | Function | Auth | Description |
